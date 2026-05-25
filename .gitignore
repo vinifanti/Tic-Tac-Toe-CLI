@@ -28,3 +28,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Project ###
+.claude/
+PRD.md
+**/PRD.md
